@@ -1,0 +1,1 @@
+The **CWS Enhanced** demo environment uses multiple Citrix technologies. Among these are NetScaler Gateway, StoreFront, AppDNA, Skype for Business, CentOS Linux and Citrix XenApp/XenDesktop technologies to deliver management, Intranet, Web, SaaS, Windows Apps and Desktops, and data to any device, anywhere.
