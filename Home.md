@@ -1,1 +1,1 @@
-Welcome to the CWS-Enhanced wiki!
+Welcome to the **CWS Enhanced Demo** wiki!
